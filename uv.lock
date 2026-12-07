@@ -1201,7 +1201,7 @@ requires-dist = [
     { name = "boto3", specifier = ">=1.37.34" },
     { name = "google-cloud-storage", specifier = ">=3.1.0" },
     { name = "mlflow", extras = ["genai"], specifier = "==3.18.0" },
-    { name = "mlflow-oidc-auth", extras = ["cache"], specifier = "==11.7.0" },
+    { name = "mlflow-oidc-auth", extras = ["cache"], specifier = "==11.7.1" },
     { name = "prometheus-flask-exporter", specifier = ">=0.23.2" },
     { name = "psycopg", extras = ["binary"], specifier = "==3.3.6" },
     { name = "psycopg2-binary", specifier = "==2.9.11" },
@@ -1209,7 +1209,7 @@ requires-dist = [
 
 [[package]]
 name = "mlflow-oidc-auth"
-version = "11.7.0"
+version = "11.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "alembic" },
@@ -1229,9 +1229,9 @@ dependencies = [
     { name = "truststore" },
     { name = "uvicorn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ad/77/44c3367ffa7642c6cc6140ebf4d0f58b1bd0d470b8fee5960fa8166b7676/mlflow_oidc_auth-11.7.0.tar.gz", hash = "sha256:5cf0d1b209fcc299dd62c4206e6ddbdeac96447b624e3e99107eb00848b354cf", size = 1934152, upload-time = "2026-12-06T22:43:48.02Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d4/b8/f25734e93b32f1fe92b8469f6faf595be8ac5f67523f5e28ef7d9fec96e4/mlflow_oidc_auth-11.7.1.tar.gz", hash = "sha256:4ee46df837c94197f06871b37f4619a67a9639d3d862e2c885fc19db01e1d6ff", size = 1950291, upload-time = "2026-12-07T05:03:54.343Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/22/ccaa59b852d9c636452266379c56dfc04dd083bb7b06cc02db6bbad31ed2/mlflow_oidc_auth-11.7.0-py3-none-any.whl", hash = "sha256:afc2d49321c545748e170113b5514240559d641e98b8cdd1611bd54d6faa68dd", size = 2321118, upload-time = "2026-12-06T22:43:46.287Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/ea/16f39c0cd85a9de3814acaf9353fac4c4ea0aaa13822cb80aee8de097de3/mlflow_oidc_auth-11.7.1-py3-none-any.whl", hash = "sha256:0c68e80d361ecff8edac0f73eb41e828ae1682ba0d64ddc36cb3ebdcfc355986", size = 2336161, upload-time = "2026-12-07T05:03:52.55Z" },
 ]
 
 [package.optional-dependencies]
